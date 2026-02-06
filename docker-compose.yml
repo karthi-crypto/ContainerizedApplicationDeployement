@@ -1,0 +1,12 @@
+services:
+  web:
+    image: karthi8crypto/devops-dashboard-app:latest
+    container_name: dashboard_app
+    ports:
+      - "5000:5000"
+    volumes:
+      - dashboard_volume:/app
+    restart: always
+
+volumes:
+  dashboard_volume:
